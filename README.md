@@ -9,7 +9,7 @@ Interactive career-readiness lessons for grades 11–12, connecting Base Camp ex
 | 1 | Community Building | Placeholder |
 | 2 | Workplace Communication: The 7 Cs | Audit revisions approved for release |
 | 3 | Trust & Goal Setting | Audit revisions approved for release |
-| 4 | Problem-Solving | Placeholder |
+| 4 | Problem-Solving | Isolated candidate; teacher review pending |
 | 5 | Leadership | Placeholder |
 | 6 | Employee Readiness | Placeholder |
 | 7 | Comfort Zones | Placeholder |
@@ -55,3 +55,7 @@ Applies the audit recommendations through distinct fact-complete model/practice 
 ## Custom domain and release recovery
 
 The live site uses `https://careeressentials.geneseelearninglab.com/`. Preserve the root `CNAME` on future uploads. See `release-2026-10-18.md` for release scope, validation, prior commit, and recovery guidance. Older audit and verification records are historical; the current release record supersedes their pending-publication status.
+
+## Lesson 4 isolated candidate (December 28, 2026)
+
+Five lesson steps (about 57 minutes) use Define, Ideate, Test, Reflect and equally accessible fictional software and defensive cybersecurity operations scenarios. The make-up activity remains separate. The teacher-only 20-point quiz draft is stored separately with restricted access; no new school Form or student distribution was created. Confirm source attribution/rights, managed-device acceptance and exact student release with the instructor before publication. The current production branch is unchanged by this candidate.
