@@ -127,6 +127,13 @@
       "duration_minutes": 59,
       "blueprint": "lesson-3-blueprint.md",
       "revision_scope": "SMART scaffold plus audit repairs: final-draft evidence, accountability explanation, annotated career drafts, targeted feedback, usable completion, and revised repository assessment bank."
+    },
+    {
+      "number": 4,
+      "title": "Problem-Solving Is Computer Science",
+      "status": "isolated candidate staged for teacher review; no student release",
+      "duration_minutes": 57,
+      "revision_scope": "Define, Ideate, Test, Reflect, with equivalent software and defensive cybersecurity operations pathways; all data fictional."
     }
   ],
   "assessments": [
@@ -146,6 +153,14 @@
       "total_points": 20,
       "final_response": "Workplace action, measure, deadline, and realistic accountability plan.",
       "delivery_status": "Repository bank revised; separate Google Form not synchronized by repository publishing."
+    },
+    {
+      "lesson": 4,
+      "title": "Problem-Solving Assessment",
+      "format": "10 questions worth 2 points each; Q1 manual, Q2–10 multiple choice",
+      "total_points": 20,
+      "final_response": "Individual evidence-based reasoning, equally assessed across software and defensive cybersecurity pathways.",
+      "delivery_status": "Teacher-only private draft; no public questions or answer key; no deployed Form or assignment."
     }
   ],
   "media": [
@@ -201,6 +216,11 @@
       "scope": "User approved audit recommendations and explicitly requested all pending lesson changes be pushed to the repository.",
       "preview_and_publish": "User explicitly authorized implementation and repository publishing in the same request; no additional approval requested.",
       "google_forms": "No separate form mutation or publishing included."
+    },
+    "lesson_4_staging": {
+      "scope": "Approved isolated staging only. Existing production and Forms unchanged.",
+      "live_publish": null,
+      "source_and_rights": "Original student-facing paraphrase; instructor source attribution and rights confirmation required before public student release."
     }
   }
 }
